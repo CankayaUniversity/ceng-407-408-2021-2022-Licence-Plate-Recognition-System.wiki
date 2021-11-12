@@ -11,7 +11,8 @@ License Plate Identification System is a method that is frequently used in the i
 Various researchers have suggested various techniques for each step, and an individual technique has its positives and negatives. The license plate recognition method includes three main steps. This is the zone of removal of interest, removal of license plate numbers and character recognition. Below is the block diagram for the plate system in Figure 1.
 
 
-Figure 1 Block diagram of License Plate Recognition
+![Figure 1 Block diagram of License Plate Recognition](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/32a07849cc7725d01df80b9866160c68c1cfee7a/Figure%201.png)
+> Figure 1 Block diagram of License Plate Recognition
 
 License plate recognition is provided through the ANPR instrument program. Images captured using cameras show the printout of the license plate. The basic job of ANPR is to read and open the license plate. ANPR is also called ALPR (Automatic License Plate Recognition). The software of this system creates a record of all license plates which it interprets with all relevant data such as date, time and GPS location. It uses OCR technology to recognize the characters of number plates. License Plate Recognition is an important process of automated parking. It will be a feature expected by industry demand for higher commercial parking management projects in smart city areas. It has also been used for security purposes in toll collection systems, traffic control, gas stations and many other exploration opportunities. Intelligent Transportation Systems play a leading role in facilitating smart cities due to its many applications such as highway surveillance, city logistics and traffic law enforcement, and more. [1]
 With the License Plate Recognition System, our goal is to determine the license plates of vehicles using image processing methods such as character and segmentation. We aim to determine the characteristics such as the type, type, size and color of the vehicles by using the determined plates. In addition, we aim to use the deep learning method using different vehicle images and datasets of the TensorFlow library in order to be accurate and realistic when defining the license plates in the License Plate Identification System.
@@ -47,8 +48,8 @@ Computer vision and character recognition, algorithms for license plate recognit
 
 In order to detect a license plate, a deﬁnition thatcan be understood by a machine is required. Considering its features, the deﬁnition for a license plate can be stated as ‘‘a rectangular area of a vehicle with a high density of horizontal and vertical edges’’ [7]. Based on these features, many algorithms have been put forward to solve the license plate detection task and some of them are rooted in traditional computer vision techniques and some in deep learning. Figure 2 shows a classiﬁcation of the license plate detection techniques that are used in existing methods.
 
-
-Figure 2 Classification of Related License Plate Detection Techniques
+![Figure 2 Classification of Related License Plate Detection Techniques](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Figure%202.png)
+> Figure 2 Classification of Related License Plate Detection Techniques
 
 
 ### 4.1.1. Edge Based Methods
@@ -81,7 +82,8 @@ As the second stage in a multi-stage automated license plate recognition pipelin
  
 For instance, many countries have strict regulation regarding the font and colour of the license plate and usually, they are selected to be easy to read. However, there are some unique issues associated with the license plates [13]. For instance, since the image is taken outdoors, the system designers have to consider aspects such as variable ambient light, uneven brightness, effect of weather. Despite having a standard license plate, they still could be damaged or rotated. Figure 3 shows the recognition pipeline of a typical ALPR system with possible techniques applicable for each stage. However, some of the tasks can be omitted depending on the selected techniques. 
 
-Figure 3 License Plate Recognition Pipeline With Associated Techniques
+![Figure 3 License Plate Recognition Pipeline With Associated Techniques](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Figure%203.png)
+> Figure 3 License Plate Recognition Pipeline With Associated Techniques
 
 
 ### 4.2.1. Pre-processing Techniques

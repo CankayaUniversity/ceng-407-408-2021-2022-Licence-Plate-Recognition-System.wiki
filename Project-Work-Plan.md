@@ -1,0 +1,1 @@
+https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Project_Work_Plan_-_Licence_Plate_Recognition_System.xlsx

@@ -14,10 +14,10 @@ Prof. Dr. Ahmet Coşar
 
 ***
 
-* Mehmet Furkan Turan - 201726072
-* Arda Kayış - 201711043
-* Burak Çetin - 201711015
-* Doğukan Tutak - 201711065
+* [Mehmet Furkan TURAN](https://github.com/mehmetfurkanturan) - 201726072
+* [Arda KAYIŞ](https://github.com/ardakayiss)- 201711043
+* [Burak ÇETİN](https://github.com/c1711015) - 201711015
+* [Doğukan TUTAK](https://github.com/Dogukantutak) - 201711065
 
 ***
 

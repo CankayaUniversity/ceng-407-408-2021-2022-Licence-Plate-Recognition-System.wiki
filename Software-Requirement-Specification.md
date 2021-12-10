@@ -171,4 +171,42 @@ License Plate Recognition System can be used in any computer environment.
 ### 4.1.1 Drawing Use Case Diagram
 
 
+> Licence Plate Recognition System Use Case Diagram
+
+### 4.1.2 Describe Most Use Cases
+
+#### 4.1.2.1 Operate The System
+
+
+#### 4.1.2.2 Receive The Image
+
+
+#### 4.1.2.3 Detect Vehicles
+
+
+#### 4.1.2.4 Detect Licence Plates
+
+
+#### 4.1.2.5 Perform Character Segmentation
+
+
+#### 4.1.2.6 Perform Optical Character Recognition
+
+
+#### 4.1.2.7 Give Vehicle Information
+
+
+#### 4.1.2.8 Display Result
+
+
+#### 4.1.2.9 Provide Support
+
+
+
+
+
+
+
+
+
 

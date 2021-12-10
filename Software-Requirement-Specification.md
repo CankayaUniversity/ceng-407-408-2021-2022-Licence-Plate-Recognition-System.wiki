@@ -216,6 +216,19 @@ License Plate Recognition System can be used in any computer environment.
 
 # References
 
+*https://dergipark.org.tr/tr/download/issue-file/34765 
+
+*https://www.geeksforgeeks.org/detect-and-recognize-car-license-plate-from-a-video-in-real-time/
+
+*https://www.cambridge.org/core/journals/apsipa-transactions-on-signal-and-information-processing/article/deep-learningbased-method-for-vehicle-licenseplate-recognition-in-natural-scene/5C9EE6C71559B5E0B2EA1B89401A068C
+
+*https://data.nal.usda.gov/data-dictionary-examples
+
+*https://creately.com/lp/data-flow-diagram-software-online/
+
+*https://lucid.app/
+
+
 
 
 

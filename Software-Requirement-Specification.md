@@ -28,7 +28,7 @@
         * [4.1.2.7 Give Vehicle Information](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4127-give-vehicle-information)
         * [4.1.2.8 Display Result](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4128-display-result)
         * [4.1.2.9 Provide Support](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4129-provide-support)
-* [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#references)
+* [5. References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#references)
 
 ***
 
@@ -246,7 +246,7 @@ License Plate Recognition System can be used in any computer environment.
 
 ***
 
-# References
+# 5. References
 
 * https://dergipark.org.tr/tr/download/issue-file/34765 
 

@@ -103,32 +103,30 @@ It is assumed that the system should be trained and tested using the sources in 
 
 ### 3.1.1 User Interface
 
-***
-
 Since the users will use more compilers in the License Plate Recognition System, the recognized license plates on the vehicles and their outputs will be displayed here.
 
 **Requirement 1: Running the Compiler**
 In this interface, the user can operate the system with the buttons on the compiler and observe the outputs.
 
-### 3.1.2 Hardware Interface 
-
 ***
+
+### 3.1.2 Hardware Interface 
 
 **Requirement 1:** For the License Plate Recognition System, a computer that can train the data in deep learning and that has good enough hardware should be used.
 
 **Requirement 2:** Thanks to the ESP32 camera module as an external camera, video transfer is carried out over Wi-Fi. The video taken from the camera reaches the computer and plate recognition is performed.
 
-### 3.1.3 Software Interfaces
-
 ***
+
+### 3.1.3 Software Interfaces
 
 **Requirement 1:** As operating systems, any Windows, Linux and MacOS operating systems with the latest version are chosen as much as possible for the best support and ease of use.
 
 **Requirement 2:** Libraries such as TensorFlow and OpenCV are planned to be used for the license plate recognition system. Therefore, compilers such as Visual Studio, PyCharm and Spyder are used that support these libraries and Python language.
 
-### 3.1.4 Communication Interfaces
-
 ***
+
+### 3.1.4 Communication Interfaces
 
 **Requirement 1:** In case of using the external camera, the network connection is required to be stable in order to establish the connection properly.
 

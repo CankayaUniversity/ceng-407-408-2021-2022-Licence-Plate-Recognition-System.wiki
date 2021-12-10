@@ -18,6 +18,7 @@ Prof. Dr. Ahmet Coşar
 * [Arda KAYIŞ](https://github.com/ardakayiss)- 201711043
 * [Burak ÇETİN](https://github.com/c1711015) - 201711015
 * [Doğukan TUTAK](https://github.com/Dogukantutak) - 201711065
+* [Muhammed Emin Atalık](https://github.com/metalik95) - 201711003
 
 ***
 

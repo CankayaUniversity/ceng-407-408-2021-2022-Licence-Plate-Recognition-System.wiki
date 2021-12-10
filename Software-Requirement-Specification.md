@@ -1,34 +1,34 @@
-> 1. Introduction
-> 1.1 Purpose
-> 1.2 Scope of Project
-> 2. General Description
-> 2.1 Glossary (Definitions, Acronyms, and Abbreviations)
-> 2.2 User Characteristics
-> 2.3 Product Perspective
-> 2.4 Overview of Functional Requirements
-> 2.5 General Constraints and Assumptions
-> 3. Specific Requirements
-> > 3.1 Interface Requirements
-> 3.1.1 User Interface
-> 3.1.2 Hardware Interface
-> 3.1.3 Software Interfaces
-> 3.1.4 Communication Interfaces
-> 3.2 Detailed Description of Functional Requirements
-> 3.3 Non-Functional Requirements
-> 4. Analysis –UML
-> 4.1 Use cases
-> 4.1.1 Drawing Use Case Diagram
-> 4.1.2 Describe Most Use Cases
-> 4.1.2.1 Operate The System
-> 4.1.2.2 Receive The Image
-> 4.1.2.3 Detect Vehicles
-> 4.1.2.4 Detect Licence Plates
-> 4.1.2.5 Perform Character Segmentation
-> 4.1.2.6 Perform Optical Character Recognition
-> 4.1.2.7 Give Vehicle Information
-> 4.1.2.8 Display Result
-> 4.1.2.9 Provide Support
-> References
+* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#1-introduction)
+  * [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#11-purpose)
+  * [1.2 Scope of Project](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#12-scope-of-project)
+* [2. General Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#2-general-description)
+  * [2.1 Glossary (Definitions, Acronyms, and Abbreviations)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#21-glossary-definitions-acronyms-and-abbreviations)
+  * [2.2 User Characteristics](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#22-user-characteristics)
+  * [2.3 Product Perspective](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#23-product-perspective)
+  * [2.4 Overview of Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#24-overview-of-functional-requirements)
+  * [2.5 General Constraints and Assumptions](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#25-general-constraints-and-assumptions)
+* [3. Specific Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#3-specific-requirements)
+  * [3.1 Interface Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#31-interface-requirements)
+      * [3.1.1 User Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#311-user-interface)
+      * [3.1.2 Hardware Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#312-hardware-interface)
+      * [3.1.3 Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#313-software-interfaces)
+      * [3.1.4 Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#314-communication-interfaces)
+    * [3.2 Detailed Description of Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#32-detailed-description-of-functional-requirements)
+    * [3.3 Non-Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#33-non-functional-requirements)
+* [4. Analysis –UML](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4-analysis-uml)
+    * [4.1 Use cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#41-use-cases)
+      * [4.1.1 Drawing Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#411-drawing-use-case-diagram)
+      * [4.1.2 Describing Most Use Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#412-describe-most-use-cases)
+        * [4.1.2.1 Operate The System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4121-operate-the-system)
+        * [4.1.2.2 Receive The Image](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4122-receive-the-image)
+        * [4.1.2.3 Detect Vehicles](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4123-detect-vehicles)
+        * [4.1.2.4 Detect Licence Plates](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4124-detect-licence-plates)
+        * [4.1.2.5 Perform Character Segmentation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4125-perform-character-segmentation)
+        * [4.1.2.6 Perform Optical Character Recognition](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4126-perform-optical-character-recognition)
+        * [4.1.2.7 Give Vehicle Information](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4127-give-vehicle-information)
+        * [4.1.2.8 Display Result](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4128-display-result)
+        * [4.1.2.9 Provide Support](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#4129-provide-support)
+* [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#references)
 
 ***
 
@@ -205,7 +205,7 @@ License Plate Recognition System can be used in any computer environment.
 ![Licence Plate Recognition System Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase%20Diagram.png)
 > Licence Plate Recognition System Use Case Diagram
 
-### 4.1.2 Describe Most Use Cases
+### 4.1.2 Describing Most Use Cases
 
 #### 4.1.2.1 Operate The System
 

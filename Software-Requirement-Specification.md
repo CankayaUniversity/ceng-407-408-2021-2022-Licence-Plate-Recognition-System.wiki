@@ -20,8 +20,8 @@ With the License Plate Recognition System, our goal is to determine the license 
 # 2. General Description
 ## 2.1 Glossary (Definitions, Acronyms, and Abbreviations)
 
-> ***
-
+![Glossary of the Licence Plate Recognition System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Glossary.png)
+> Glossary of the Licence Plate Recognition System
 
 ## 2.2 User Characteristics
 
@@ -170,40 +170,51 @@ License Plate Recognition System can be used in any computer environment.
 
 ### 4.1.1 Drawing Use Case Diagram
 
-
+![Licence Plate Recognition System Use Case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase%20Diagram.png)
 > Licence Plate Recognition System Use Case Diagram
 
 ### 4.1.2 Describe Most Use Cases
 
 #### 4.1.2.1 Operate The System
 
+> ![Operate The System Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_1.jpg)
 
 #### 4.1.2.2 Receive The Image
 
+> ![Receive The Image Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_2.jpg)
 
 #### 4.1.2.3 Detect Vehicles
 
+> ![Detect Vehicles Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_3.jpg)
 
 #### 4.1.2.4 Detect Licence Plates
 
+> ![Detect Licence Plates Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_4.png)
 
 #### 4.1.2.5 Perform Character Segmentation
 
+> ![Perform Character Segmentation Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_5.png)
 
 #### 4.1.2.6 Perform Optical Character Recognition
 
+> ![Perform Optical Character Recognition Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_6.png)
 
 #### 4.1.2.7 Give Vehicle Information
 
+> ![Give Vehicle Information Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_7.png)
 
 #### 4.1.2.8 Display Result
 
+> ![Display Result Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_8.png)
 
 #### 4.1.2.9 Provide Support
 
+> ![Provide Support Use Case](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Usecase/Usecase_9.png)
 
 
+***
 
+# References
 
 
 

@@ -1,34 +1,36 @@
-1. Introduction
-1.1 Purpose
-1.2 Scope of Project
-2. General Description
-2.1 Glossary (Definitions, Acronyms, and Abbreviations)
-2.2 User Characteristics
-2.3 Product Perspective
-2.4 Overview of Functional Requirements
-2.5 General Constraints and Assumptions
-3. Specific Requirements
-3.1 Interface Requirements
-3.1.1 User Interface
-3.1.2 Hardware Interface
-3.1.3 Software Interfaces
-3.1.4 Communication Interfaces
-3.2 Detailed Description of Functional Requirements
-3.3 Non-Functional Requirements
-4. Analysis –UML
-4.1 Use cases
-4.1.1 Drawing Use Case Diagram
-4.1.2 Describe Most Use Cases
-4.1.2.1 Operate The System
-4.1.2.2 Receive The Image
-4.1.2.3 Detect Vehicles
-4.1.2.4 Detect Licence Plates
-4.1.2.5 Perform Character Segmentation
-4.1.2.6 Perform Optical Character Recognition
-4.1.2.7 Give Vehicle Information
-4.1.2.8 Display Result
-4.1.2.9 Provide Support
-References
+> 1. Introduction
+> 1.1 Purpose
+> 1.2 Scope of Project
+> 2. General Description
+> 2.1 Glossary (Definitions, Acronyms, and Abbreviations)
+> 2.2 User Characteristics
+> 2.3 Product Perspective
+> 2.4 Overview of Functional Requirements
+> 2.5 General Constraints and Assumptions
+> 3. Specific Requirements
+> > 3.1 Interface Requirements
+> 3.1.1 User Interface
+> 3.1.2 Hardware Interface
+> 3.1.3 Software Interfaces
+> 3.1.4 Communication Interfaces
+> 3.2 Detailed Description of Functional Requirements
+> 3.3 Non-Functional Requirements
+> 4. Analysis –UML
+> 4.1 Use cases
+> 4.1.1 Drawing Use Case Diagram
+> 4.1.2 Describe Most Use Cases
+> 4.1.2.1 Operate The System
+> 4.1.2.2 Receive The Image
+> 4.1.2.3 Detect Vehicles
+> 4.1.2.4 Detect Licence Plates
+> 4.1.2.5 Perform Character Segmentation
+> 4.1.2.6 Perform Optical Character Recognition
+> 4.1.2.7 Give Vehicle Information
+> 4.1.2.8 Display Result
+> 4.1.2.9 Provide Support
+> References
+
+***
 
 
 # 1. Introduction

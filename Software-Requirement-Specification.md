@@ -71,6 +71,8 @@ It is assumed that the system should be trained and tested using the sources in 
 
 ### 3.1.1 User Interface
 
+***
+
 Since the users will use more compilers in the License Plate Recognition System, the recognized license plates on the vehicles and their outputs will be displayed here.
 
 **Requirement 1: Running the Compiler**
@@ -78,17 +80,23 @@ In this interface, the user can operate the system with the buttons on the compi
 
 ### 3.1.2 Hardware Interface 
 
+***
+
 **Requirement 1:** For the License Plate Recognition System, a computer that can train the data in deep learning and that has good enough hardware should be used.
 
 **Requirement 2:** Thanks to the ESP32 camera module as an external camera, video transfer is carried out over Wi-Fi. The video taken from the camera reaches the computer and plate recognition is performed.
 
 ### 3.1.3 Software Interfaces
 
+***
+
 **Requirement 1:** As operating systems, any Windows, Linux and MacOS operating systems with the latest version are chosen as much as possible for the best support and ease of use.
 
 **Requirement 2:** Libraries such as TensorFlow and OpenCV are planned to be used for the license plate recognition system. Therefore, compilers such as Visual Studio, PyCharm and Spyder are used that support these libraries and Python language.
 
 ### 3.1.4 Communication Interfaces
+
+***
 
 **Requirement 1:** In case of using the external camera, the network connection is required to be stable in order to establish the connection properly.
 
@@ -129,17 +137,19 @@ By using the deep learning method in the License Plate Recognition System, it pr
 
 ## 3.3 Non-Functional Requirements
 
+***
 
-**Requirement 1: Speed **
+
+**Requirement 1: Speed**
 In the License Plate Recognition System, it is important that there is a minimum delay in the image source.
 
 **Requirement 2: Size**
 According to the size of the images in the Plate Recognition System and the size of the libraries used, it will occupy a certain space on the computer.
 
-**Requirement 3: Performance **
+**Requirement 3: Performance**
 In the License Plate Recognition System, the performance of the recognition process of the license plates may vary depending on the camera or the current operating speed of the computer.
 
-**Requirement 4: Usability **
+**Requirement 4: Usability**
 In order to use the deep learning method in the License Plate Recognition System, certain libraries must be on the computer and the images must be transferred to the computer to be run.
 
 **Requirement 5: Reliability**
@@ -152,6 +162,13 @@ License plate recognition shall be done according to changing ambient conditions
 License Plate Recognition System can be used in any computer environment.
 
 
+***
+
+# 4. Analysis –UML
+
+## 4.1 Use cases
+
+### 4.1.1 Drawing Use Case Diagram
 
 
 

@@ -1,4 +1,4 @@
-* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#1-introduction)
+* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirements-Specification#1-introduction)
   * [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#11-purpose)
   * [1.2 Scope of Project](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#12-scope-of-project)
 * [2. General Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirement-Specification#2-general-description)

@@ -1,4 +1,16 @@
-
+* [1. Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#1-introduction)
+  * [1.1 Purpose](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#11-purpose)
+  * [1.2 Overview](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#12-overview)
+  * [1.3 Definitions, Acronyms](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#13-definitions-and-acronyms)
+* [2. System Overview](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#2-system-overview)
+* [3. System Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#3-system-design)
+  * [3.1 Architectural Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#31-architectural-design)
+  * [3.2 Decomposition Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#32-decomposition-description)
+    * [Class Diagram:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#class-diagram)
+    * [Activity Diagram:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#activity-diagram)
+    * [Data Flow Diagram (DFD) Diagram:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#data-flow-diagram-dfd)
+* [4. User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#4-user-interface-design)
+* [5. References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#5-references)
 
 # 1. Introduction
 ## 1.1 Purpose

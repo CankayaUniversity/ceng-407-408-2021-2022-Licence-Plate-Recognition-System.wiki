@@ -53,7 +53,7 @@ In the Plate Recognition System, the recognition process of the plates first tak
 # 3. System Design
 ## 3.1 Architectural Design
 
-
+![Architectural Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Architectural%20Design.jpg)
 > Architectural Design of the Licence Plate Recognition System
 
 
@@ -67,14 +67,12 @@ In the Plate Recognition System, the recognition process of the plates first tak
 
 ### Decomposition Diagram:
 
-
-
+![Decomposition Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Decomposition%20Diagram.png)
 > Decomposition Diagram of the Licence Plate Recognition System
 
 ***
 
 ### Class Diagram:
-
 
 
 > Class Diagram of the Licence Plate Recognition System
@@ -83,8 +81,7 @@ In the Plate Recognition System, the recognition process of the plates first tak
 
 ### Activity Diagram:
 
-
-
+![Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Activity%20Diagram.png)
 > Activity Diagram of the Licence Plate Recognition System
 
 ***
@@ -93,14 +90,13 @@ In the Plate Recognition System, the recognition process of the plates first tak
 
 **LEVEL 0:**
 
-
-
+![DFD - Level 0](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/DFD%20-%20Level%200.jpeg)
+> Data Flow Diagram of the Licence Plate Recognition System Level 0
 
 **LEVEL 1:**
 
-
-> Data Flow Diagrams of the Licence Plate Recognition System
-
+![DFD - Level 1](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/DFD%20-%20Level%201.png)
+> Data Flow Diagram of the Licence Plate Recognition System Level 1
 
 ***
 

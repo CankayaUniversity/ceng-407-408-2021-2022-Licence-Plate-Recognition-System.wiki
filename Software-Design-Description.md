@@ -114,6 +114,7 @@ In the Plate Recognition System, the recognition process of the plates first tak
 
 # 4. User Interface Design
 
+***
 
 # 5. References
 

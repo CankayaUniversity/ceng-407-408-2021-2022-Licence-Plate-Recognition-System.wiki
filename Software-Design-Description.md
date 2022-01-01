@@ -115,6 +115,13 @@ In the Plate Recognition System, the recognition process of the plates first tak
 
 # 4. User Interface Design
 
+**Display Result**
+
+![Display Result User Interface of the Licence Plate Recognition System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/User%20Interface.png)
+> Display Result User Interface of the Licence Plate Recognition System
+
+After users run the License Plate Recognition System, the system performs license plate recognition. The license plate of the vehicles is recognized through the image taken from the video. After the users run the program, the result of the license plate recognition process is written on the screen as in the interface. In this way, users can clearly see the result of the license plate recognition process.
+
 ***
 
 # 5. References

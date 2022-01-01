@@ -11,7 +11,7 @@
     * [Activity Diagram:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#activity-diagram)
     * [Data Flow Diagram (DFD) Diagram:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#data-flow-diagram-dfd)
 * [4. User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#4-user-interface-design)
-    * [Display Result] (https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#display-result)
+  * [Display Result](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#display-result)
 * [5. References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description#5-references)
 
 # 1. Introduction

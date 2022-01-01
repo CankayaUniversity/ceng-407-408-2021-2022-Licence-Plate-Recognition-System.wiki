@@ -115,7 +115,7 @@ In the Plate Recognition System, the recognition process of the plates first tak
 
 # 4. User Interface Design
 
-**Display Result**
+## Display Result
 
 ![Display Result User Interface of the Licence Plate Recognition System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/User%20Interface.png)
 > Display Result User Interface of the Licence Plate Recognition System

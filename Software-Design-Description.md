@@ -117,7 +117,7 @@ In the Plate Recognition System, the recognition process of the plates first tak
 
 ### Sequence Diagram:
 
-![Sequence Diagram of the Licence Plate Recognition System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Sequence%20Diagram.png)
+![Sequence Diagram of the Licence Plate Recognition System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Sequence%20Diagram.jpg)
 > Sequence Diagram of the Licence Plate Recognition System
 
 ***

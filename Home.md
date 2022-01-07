@@ -29,3 +29,4 @@ Prof. Dr. Ahmet Coşar
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirements-Specification)
 * [Project Webpage](https://licenceplaterecogn.wixsite.com/licenceplaterecog)
 * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Project-Report)

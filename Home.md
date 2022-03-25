@@ -30,3 +30,4 @@ Prof. Dr. Ahmet Coşar
 * [Project Webpage](https://licenceplaterecogn.wixsite.com/licenceplaterecog)
 * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description)
 * [Project Report CENG 407](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Project-Report-CENG-407)
+* [Project Presentation CENG 407](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Project-Presentation-CENG-407)

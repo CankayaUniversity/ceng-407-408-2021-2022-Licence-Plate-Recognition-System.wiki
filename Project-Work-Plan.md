@@ -1,1 +1,1 @@
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Work%20Plan.jpg)
+[CENG 408 Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Project%20Work%20Plan%20CENG%20408.png)

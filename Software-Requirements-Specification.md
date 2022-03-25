@@ -114,7 +114,7 @@ In this interface, the user can operate the system with the buttons on the compi
 
 **Requirement 1:** For the License Plate Recognition System, a computer that can train the data in deep learning and that has good enough hardware should be used.
 
-**Requirement 2:** Thanks to the ESP32 camera module as an external camera, video transfer is carried out over Wi-Fi. The video taken from the camera reaches the computer and plate recognition is performed.
+**Requirement 2:** Thanks to the ESP32 camera module as an external camera, video transfer is carried out over Wi-Fi. The video taken from the camera reaches the computer and plate recognition is performed. The connection between the ESP32 camera module and the computer is provided by the FTDI module. In case the ESP32 is used other than the computer, the battery is used as the power supply and the cables are used for the connection.
 
 ***
 
@@ -122,7 +122,7 @@ In this interface, the user can operate the system with the buttons on the compi
 
 **Requirement 1:** As operating systems, any Windows, Linux and MacOS operating systems with the latest version are chosen as much as possible for the best support and ease of use.
 
-**Requirement 2:** Libraries such as TensorFlow and OpenCV are planned to be used for the license plate recognition system. Therefore, compilers such as Visual Studio, PyCharm and Spyder are used that support these libraries and Python language.
+**Requirement 2:** Libraries such as TensorFlow and OpenCV are planned to be used for the license plate recognition system. Therefore, compilers such as Visual Studio, PyCharm, Spyder and Arduino IDE are used that support these libraries and Python language.
 
 ***
 

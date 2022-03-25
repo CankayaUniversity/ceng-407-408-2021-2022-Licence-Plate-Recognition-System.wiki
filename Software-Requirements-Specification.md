@@ -52,7 +52,22 @@ With the License Plate Recognition System, our goal is to determine the license 
 # 2. General Description
 ## 2.1 Glossary (Definitions, Acronyms, and Abbreviations)
 
-![Glossary of the Licence Plate Recognition System](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Glossary.png)
+| Term          | Definition    |
+| ------------- | ------------- |
+| Camera  | A device for recording visual images in the form of photographic, film or video signals.  |
+| Character Recognition  | Character recognition is a method for computers to recognize written or printed characters like numbers or letters and convert them into a format that the computer can understand.  |
+| Character Segmentation  | Character segmentation is a process that attempts to break down a picture of a series of characters into individual symbol subimages. It's one of the decision-making stages of an optical character recognition system (OCR).  |
+| Deep Learning  | Deep learning is a machine learning and artificial intelligence (AI) technique that is modeled after how humans learn. In contrast to the usual, machine learning algorithms, which are linear, the complexity and abstraction of deep learning algorithms are constructed in a hierarchy.  |
+| Keras  | Keras is an open-source software library for artificial neural networks that includes a Python interface. Keras acts as an interface for the TensorFlow.  |
+| Licence Plate  | A license plate is a sign that is placed on the front and back of a car and displays the vehicle's license number. A rectangular, generally metal plate with a series of numbers, letters, or both that is issued by a government to identify a legally registered vehicle one of the signs with numbers on it at the front and back of a car.  |
+| Licence Plate Recognition System  | A license plate recognition system is a form of technology, primarily software, that allows computers to read the registration number (license number) of automobiles from digital images automatically.  |
+| Optical Character Recognition (OCR)  | The electronic or mechanical translation of images of typed, handwritten, or printed text into machine-encoded text, whether from a scanned document, a photo of a document, a scene photo, or subtitle text superimposed on an image, is known as optical character recognition or optical character reader.  |
+| OpenCV (Open Source Computer Vision Library)  | OpenCV is a programming library geared mostly at real-time computer vision.  |
+| Python  | Python has a standard library in the works, as well as a few AI libraries. It offers a simple control flow and data structures, as well as a straightforward syntax. It also allows for interpretative run-time without the use of traditional compiler languages. Python is very good for prototyping AI algorithms because of this.  |
+| Software Requirements Specification  | A document that completely specifies all of the functions of a proposed system as well as the limitations that it must work under. For example, this document.  |
+| Users  | The person using the License Plate Recognition System.  |
+
+
 > Glossary of the Licence Plate Recognition System
 
 ## 2.2 User Characteristics

@@ -15,7 +15,7 @@
 * [6. TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#6-test-design-specifications)
   * [6.1 Detection Vehicles (DV)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#61-detection-vehicles-dv)
     * [6.1.1 Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#611-subfeatures-to-be-tested)
-      * [6.1.1.1 Camera Connection (DV.CC)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#611-subfeatures-to-be-tested)
+      * [6.1.1.1 Camera Connection (DV.CC)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#6211-camera-connection-dlpcc)
       * [6.1.1.2 Vehicle Size (DV.VS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#611-subfeatures-to-be-tested)
     * [6.1.2 Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#612-test-cases)
   * [6.2 Detection Licence Plates (DLP)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#62-detection-licence-plates-dlp)

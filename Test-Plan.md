@@ -16,7 +16,7 @@
   * [6.1 Detection Vehicles (DV)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#61-detection-vehicles-dv)
     * [6.1.1 Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#611-subfeatures-to-be-tested)
       * [6.1.1.1 Camera Connection (DV.CC)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#6211-camera-connection-dlpcc)
-      * [6.1.1.2 Vehicle Size (DV.VS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#611-subfeatures-to-be-tested)
+      * [6.1.1.2 Vehicle Size (DV.VS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#6112-vehicle-size-dvvs)
     * [6.1.2 Test Cases](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#612-test-cases)
   * [6.2 Detection Licence Plates (DLP)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#62-detection-licence-plates-dlp)
     * [6.2.1 Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#621-subfeatures-to-be-tested)
@@ -37,7 +37,7 @@
   * [7.7 DLP.LPS.01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#77-dlplps01)
   * [7.8 OCR.CS.01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#78-ocrcs01)
   * [7.9 OCR.CS.02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#79-ocrcs02)
-  * [8. Test Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#8-test-results)
+* [8. Test Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#8-test-results)
 
 
 # 1. INTRODUCTION

@@ -44,7 +44,7 @@
 
 ## 1.1 Version Control
 
-...
+![Version Control](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/version%20control.png)
 
 ## 1.2 Overview
 

@@ -1,0 +1,174 @@
+# 1. INTRODUCTION
+
+## 1.1 Version Control
+
+...
+
+## 1.2 Overview
+
+Our project is License Plate Recognition System. The use cases of the system are explained in the SRS document. Accordingly, the features required for license plate recognition will be tested.
+
+## 1.3 Scope
+
+Scope of this document specifies test plan specifications according to the use cases found in the Software Requirements Specification Document. This document includes features that should be tested, features that will not be tested, test design features, and detailed test cases of use cases according to the test plan. 
+
+## 1.4 Terminology
+
+..
+
+
+# 2. FEATURES TO BE TESTED
+
+This section lists and gives a brief description of all the main features of our project that will be tested. For each major feature there will be a Test Design Specification appended to the end of this document.
+
+## 2.1 Detection Vehicles (DV)
+
+License Plate Recognition System can recognize vehicles in order to detect license plates.
+
+## 2.2 Detection Licence Plates (DLP)
+
+License Plate Recognition System can detect plate through the software used in the system.
+
+## 2.3 Optical Character Recognition (OCR) 
+
+License Plate Recognition System detects the characters on the plate using OCR method in plate detection.  
+
+# 3. FEATURES NOT TO BE TESTED
+
+## 3.1 Working in Different Environmental Conditions
+
+Since the License Plate Recognition System will take images with the camera and transfer them to the computer, it can detect license plates when the ambient conditions are good. Therefore, the operation of the License Plate Recognition System in different environmental and weather conditions will not be tested.
+
+# 4. ITEM PASS/FAIL CRITERIA
+
+License Plate Recognition System performs plate recognition by taking images in real time with the camera. If the camera is disconnected, it cannot detect the license plate due to the lack of image transmission.
+
+## 4.1 Exit Criteria
+
+* 100% of the test cases are executed
+* 90% of the test cases passed
+* All High and Medium Priority test cases passed
+
+# 5. REFERENCES
+
+[1] CENG408_Group21_SRS, April 1, 2022. Available <br/>
+https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Requirements-Specification
+
+
+[2] CENG408_Group21_SDD, April 1, 2022. Available <br/>
+https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Software-Design-Description
+
+[3] CENG408_Group21_ProjectReport, April 1, 2022. Available <br/>
+https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/CENG%20407%20Licence%20Plate%20Recognition%20System%20Project%20Report.pdf
+
+# 6. TEST DESIGN SPECIFICATIONS
+
+## 6.1 Detection Vehicles (DV)
+
+### 6.1.1 Subfeatures To Be Tested
+
+**6.1.1.1 Camera Connection (DV.CC)**
+
+In order to detect vehicles in the License Plate Recognition System, a real-time connection is provided with the ESP32 camera module using Wi-Fi. After the camera connection is established, image transfer is provided and vehicle detection becomes possible.
+
+**6.1.1.2 Vehicle Size (DV.VS)**
+While detecting vehicles in the License Plate Recognition System, whether the objects are vehicles or not is determined according to their dimensions and features.
+
+### 6.1.2 Test Cases
+
+Here are the system's test cases for the Detection Vehicles feature.
+
+...
+
+...
+
+
+## 6.2 Detection Licence Plates (DLP)
+
+### 6.2.1 Subfeatures To Be Tested
+
+**6.2.1.1 Camera Connection (DLP.CC)**
+
+Real-time connection is provided with the ESP32 camera module using Wi-Fi for plate detection. After the camera connection is established, image transfer is provided and plate detection becomes possible.
+
+**6.2.1.2 Licence Plate Size (DLP.LPS)**
+
+After the vehicle is detected, the license plate recognition process is performed by considering the smallest rectangle with the plate size.
+
+### 6.2.2 Test Cases
+
+Here are the system's test cases for the Detection Licence Plates feature.
+
+...
+
+...
+
+## 6.3 Optical Character Recognition (OCR)
+
+### 6.3.1 Subfeatures To Be Tested
+
+**6.3.1.1 Character Segmentation**
+
+After the license plate recognition process is performed in the License Plate Recognition System, the parts containing the characters are separated by the character segmentation method.
+
+### 6.3.2 Test Cases
+
+Here are the system's test cases for the Optical Character Recognition (OCR) feature.
+
+...
+
+...
+
+
+# 7. Detailed Test Cases
+
+
+## 7.1 DV.CC.01
+
+...
+
+
+## 7.2 DV.CC.02
+
+...
+
+
+## 7.3 DV.VS.01
+
+...
+
+
+## 7.4 DV.VS.02
+
+...
+
+
+## 7.5 DLP.CC.01
+
+...
+
+
+## 7.6 DLP.CC.02
+
+...
+
+
+## 7.7 DLP.LPS.01
+
+...
+
+
+## 7.8 OCR.CS.01
+
+...
+
+
+## 7.9 OCR.CS.02
+
+...
+
+
+# 8. Test Results
+
+Test implementations are ongoing and will be added later.
+

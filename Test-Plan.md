@@ -56,8 +56,7 @@ Scope of this document specifies test plan specifications according to the use c
 
 ## 1.4 Terminology
 
-..
-
+![Terminology](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/terminology.png)
 
 # 2. FEATURES TO BE TESTED
 
@@ -121,9 +120,9 @@ While detecting vehicles in the License Plate Recognition System, whether the ob
 
 Here are the system's test cases for the Detection Vehicles feature.
 
-...
+![Camera Connection (DV.CC)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/detection%20vehicles_1.png)
 
-...
+![Vehicle Size (DV.VS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/detection%20vehicles_2.png)
 
 
 ## 6.2 Detection Licence Plates (DLP)
@@ -142,9 +141,9 @@ After the vehicle is detected, the license plate recognition process is performe
 
 Here are the system's test cases for the Detection Licence Plates feature.
 
-...
+![Camera Connection (DLP.CC)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/licence%20plate_1.png)
 
-...
+![Licence Plate Size (DLP.LPS)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/licence%20plate_2.png)
 
 ## 6.3 Optical Character Recognition (OCR)
 
@@ -158,9 +157,7 @@ After the license plate recognition process is performed in the License Plate Re
 
 Here are the system's test cases for the Optical Character Recognition (OCR) feature.
 
-...
-
-...
+![Character Segmentation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/character%20recognition_1.png)
 
 
 # 7. Detailed Test Cases
@@ -168,47 +165,47 @@ Here are the system's test cases for the Optical Character Recognition (OCR) fea
 
 ## 7.1 DV.CC.01
 
-...
+![DV.CC.01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/DV.CC.01.png)
 
 
 ## 7.2 DV.CC.02
 
-...
+![DV.CC.02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/DV.CC.02.png)
 
 
 ## 7.3 DV.VS.01
 
-...
+![DV.VS.01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/DV.VS.01.png)
 
 
 ## 7.4 DV.VS.02
 
-...
+![DV.VS.02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/DV.VS.02.png)
 
 
 ## 7.5 DLP.CC.01
 
-...
+![DLP.CC.01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/DLP.CC.01.png)
 
 
 ## 7.6 DLP.CC.02
 
-...
+![DLP.CC.02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/DLP.CC.02.png)
 
 
 ## 7.7 DLP.LPS.01
 
-...
+![DLP.LPS.01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/DLP.LPS.01.png)
 
 
 ## 7.8 OCR.CS.01
 
-...
+![OCR.CS.01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/OCR.CS.01.png)
 
 
 ## 7.9 OCR.CS.02
 
-...
+![OCR.CS.02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/OCR.CS.02.png)
 
 
 # 8. Test Results

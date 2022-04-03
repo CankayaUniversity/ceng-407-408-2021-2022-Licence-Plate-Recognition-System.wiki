@@ -1,3 +1,23 @@
+[1. INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#1-introduction)
+[1.1 Version Control](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#11-version-control)
+[1.2 Overview](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#12-overview)
+[1.3 Scope](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#13-scope)
+[1.4 Terminology](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#14-terminology)
+[2. FEATURES TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#2-features-to-be-tested)
+[2.1 Detection Vehicles (DV)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#21-detection-vehicles-dv)
+[2.2 Detection Licence Plates (DLP)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#22-detection-licence-plates-dlp)
+[2.3 Optical Character Recognition (OCR)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#23-optical-character-recognition-ocr)
+[3. FEATURES NOT TO BE TESTED](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#3-features-not-to-be-tested)
+[3.1 Working in Different Environmental Conditions](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#31-working-in-different-environmental-conditions)
+[4. ITEM PASS/FAIL CRITERIA](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#4-item-passfail-criteria)
+[4.1 Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#41-exit-criteria)
+[5. REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#5-references)
+[6. TEST DESIGN SPECIFICATIONS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#6-test-design-specifications)
+[6.1 Detection Vehicles (DV)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#61-detection-vehicles-dv)
+[6.1.1 Subfeatures To Be Tested](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#611-subfeatures-to-be-tested)
+
+
+
 # 1. INTRODUCTION
 
 ## 1.1 Version Control
@@ -87,11 +107,11 @@ Here are the system's test cases for the Detection Vehicles feature.
 
 ### 6.2.1 Subfeatures To Be Tested
 
-**6.2.1.1 Camera Connection (DLP.CC)**
+### 6.2.1.1 Camera Connection (DLP.CC)
 
 Real-time connection is provided with the ESP32 camera module using Wi-Fi for plate detection. After the camera connection is established, image transfer is provided and plate detection becomes possible.
 
-**6.2.1.2 Licence Plate Size (DLP.LPS)**
+### 6.2.1.2 Licence Plate Size (DLP.LPS)
 
 After the vehicle is detected, the license plate recognition process is performed by considering the smallest rectangle with the plate size.
 
@@ -107,7 +127,7 @@ Here are the system's test cases for the Detection Licence Plates feature.
 
 ### 6.3.1 Subfeatures To Be Tested
 
-**6.3.1.1 Character Segmentation**
+### 6.3.1.1 Character Segmentation
 
 After the license plate recognition process is performed in the License Plate Recognition System, the parts containing the characters are separated by the character segmentation method.
 

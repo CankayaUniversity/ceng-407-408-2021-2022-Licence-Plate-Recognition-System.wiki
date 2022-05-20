@@ -67,7 +67,7 @@ On "User Variables" segment, select "Path" and press "Edit".
 
 Press New and type, Tesseract Path as “C:\Program Files\Tesseract-OCR” Press OK. Close all Windows.
 
-### 3. Installing Python
+### 3. Installing Python:
 
 To download binary files for Python IDE go [Download Python | Python.org](https://www.python.org/downloads/).
 
@@ -105,7 +105,7 @@ Open the [OpenCV Page]( https://opencv.org/releases/).
 Select version and press Windows button. Download executable file. Run file and use default settings.
 
 
-### 4.Installing Python Libraries:
+### 5.Installing Python Libraries:
 
 Open terminal for Windows:  Press Windows+R button. Type cmd.
 On terminal:

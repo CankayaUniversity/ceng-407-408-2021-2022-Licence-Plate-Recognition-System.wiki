@@ -1,7 +1,7 @@
 # USER MANUAL
 
 * [A. Python Prerequisites](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#a-python-prerequisites)
-  * [1. Tesseract 4.0.0 Binaries:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#11-version-control)
+  * [1. Tesseract 4.0.0 Binaries:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#1-tesseract-400-binaries)
   * [2. Adding Path to Environment Variables:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#2-adding-path-to-environment-variables)
   * [3. Installing Python:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#3-installing-python)
   * [4. Installing OpenCV Binaries:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#4-installing-opencv-binaries)

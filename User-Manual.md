@@ -96,7 +96,7 @@ When the installation completed press Close button.
 It can also be used Microsoft Store to install app. Run Microsoft store, type python in search bar. And select version to install.
 
 
-### 4. Installing OPENCV Binaries:
+### 4. Installing OpenCV Binaries:
 
 Open the [OpenCV Page]( https://opencv.org/releases/).
 

@@ -1,6 +1,6 @@
 # USER MANUAL
 
-## A. Python Prerequisites:
+## A. Python Prerequisites
 
 ### 1. Tesseract 4.0.0 Binaries:
 
@@ -119,7 +119,7 @@ Type: <i> pip install opencv-python </i>.
 ![21](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/User-manual_images/21.png)
 
 
-## B. ESP32 CAM Prerequisites:
+## B. ESP32 CAM Prerequisites
 
 ### 1. Installing Arduino IDE:
 

@@ -160,12 +160,12 @@ Select Tools > Port > Com ( which port is used by ESP32 CAM connected).
 
 ![29](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/User-manual_images/29.jpg)
 
-On Tools Menu, select  ESP32 > AI Thinker ESP32-CAM.
+On Tools Menu, select  ESP32 Arduino > AI Thinker ESP32-CAM.
 
 
 ![30](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/User-manual_images/30.png)
 
-3. Setting Up ESP32 CAM Hardware:
+### 3. Setting Up ESP32 CAM Hardware:
 
 Board Description:
 

@@ -172,6 +172,7 @@ Board Description:
 ![31](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/User-manual_images/31.jpg)
 
 Connection Diagram with FTDI card for connection between ESP32 CAM and computer as shown in the figure.
+
 ![32](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/User-manual_images/32.png)
 
 To upload the code, follow the next steps:
@@ -184,6 +185,7 @@ After upload remove IO0 Gnd bridge and reset ESP32 CAM. Then, ESP32 CAM is ready
 ![33](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/User-manual_images/33.jpg)
 
 The connection of the camera equipment containing the voltage regulator used to provide the voltage difference between the ESP32 CAM, the battery and the battery is as shown in the figure.
+
 ![34](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/User-manual_images/34.jpg)
 
 

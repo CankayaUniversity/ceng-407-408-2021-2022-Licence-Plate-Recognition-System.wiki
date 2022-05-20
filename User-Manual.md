@@ -1,5 +1,17 @@
 # USER MANUAL
 
+* [A. Python Prerequisites](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#a-python-prerequisites)
+  * [1. Tesseract 4.0.0 Binaries:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan#11-version-control)
+  * [2. Adding Path to Environment Variables:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#2-adding-path-to-environment-variables)
+  * [3. Installing Python:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#3-installing-python)
+  * [4. Installing OpenCV Binaries:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#4-installing-opencv-binaries)
+  * [5.Installing Python Libraries:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#5installing-python-libraries)
+* [B. ESP32 CAM Prerequisites](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#b-esp32-cam-prerequisites)
+  * [1. Installing Arduino IDE:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#1-installing-arduino-ide)
+  * [2. Setting Up Arduino IDE:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#2-setting-up-arduino-ide)
+  * [3. Setting Up ESP32 CAM Hardware:](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#3-setting-up-esp32-cam-hardware)
+* [C. Program Usage and Operation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/User-Manual#c-program-usage-and-operation)
+
 ## A. Python Prerequisites
 
 ### 1. Tesseract 4.0.0 Binaries:

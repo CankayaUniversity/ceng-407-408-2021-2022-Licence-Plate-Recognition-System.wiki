@@ -38,6 +38,11 @@
   * [7.8 OCR.CS.01](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan-and-Results#78-ocrcs01)
   * [7.9 OCR.CS.02](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan-and-Results#79-ocrcs02)
 * [8. Test Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan-and-Results#8-test-results)
+  * [8.1 Individual Test Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan-and-Results#81-individual-test-results) 
+  * [8.2 Summary of Test Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan-and-Results#82-summary-of-test-results) 
+  * [8.3 Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan-and-Results#83-exit-criteria) 
+  * [8.4 Known Problems](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan-and-Results#84-known-problems) 
+  * [8.5 Conclusion](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Test-Plan-and-Results#85-conclusion) 
 
 
 # 1. INTRODUCTION

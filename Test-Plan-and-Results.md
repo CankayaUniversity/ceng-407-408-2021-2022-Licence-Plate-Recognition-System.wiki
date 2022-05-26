@@ -212,3 +212,33 @@ Here are the system's test cases for the Optical Character Recognition (OCR) fea
 
 Test implementations are ongoing and will be added later.
 
+## 8.1 Individual Test Results
+
+![Individual Test Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/Project_Result_Tables_2.PNG)
+
+## 8.2 Summary of Test Results
+
+![Summary of Test Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/Project_Result_Tables_1.PNG)
+
+We have executed 9 test cases and 8 test cases are passed. Also, 8 of high priority test cases are passed. Exit criteria is met.
+
+
+## 8.3 Exit Criteria
+
+We have executed all test cases and 88% of test cases are passed. Software development activities are completed within the expected timeline. Exit criteria is met.
+
+![Exit Criteria](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/blob/main/Wiki%20Images/Test%20Plan%20Tables/Project_Result_Tables_3.PNG)
+
+
+## 8.4 Known Problems
+
+Optimization of the camera connection for the detection algorithm could not be fully achieved. Therefore, the test case failed. The problem will be solved when the optimization between the camera and the detection software is achieved.
+
+
+## 8.5 Conclusion
+
+This section contains the test results of the “License Plate Recognition System” project. Test cases have been applied and 88% of test cases have been successfully completed. 
+
+The current phase of the project is available for use. Failed test cases to improve quality will be resolved over time.
+
+

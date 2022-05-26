@@ -210,7 +210,6 @@ Here are the system's test cases for the Optical Character Recognition (OCR) fea
 
 # 8. Test Results
 
-Test implementations are ongoing and will be added later.
 
 ## 8.1 Individual Test Results
 

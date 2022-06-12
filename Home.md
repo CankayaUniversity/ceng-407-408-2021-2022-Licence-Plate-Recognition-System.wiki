@@ -36,3 +36,4 @@ Prof. Dr. Ahmet Coşar
 * [CENG 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/CENG-408-Project-Report)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Project-Poster)
 * [Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/Demo-Video)
+* [CENG 408 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Licence-Plate-Recognition-System/wiki/CENG-408-Project-Presentation)
